@@ -1,0 +1,5 @@
+# Included in npm package:
+# dist/          (compiled JS + .d.ts + source maps)
+# README.md
+# package.json
+# LICENSE

@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": ".next",
+    "plugins": [{ "name": "next" }],
+    "paths": {
+      "@/*": ["./*"],
+      "tailwind-styled-v4": ["../../src/index.ts"],
+      "tailwind-styled-v4/compiler": ["../../src/compiler/index.ts"]
+    }
+  },
+  "include": [".", "../../src"],
+  "exclude": ["node_modules"]
+}

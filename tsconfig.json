@@ -1,0 +1,47 @@
+{
+  "compilerOptions": {
+    // ── Target & Module ────────────────────────────────────────────────────
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES5", "ES2020", "DOM", "DOM.Iterable"],
+
+    // ── JSX ───────────────────────────────────────────────────────────────
+    "jsx": "react-jsx",
+
+    // ── Output ────────────────────────────────────────────────────────────
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "dist",
+    "rootDir": "src",
+
+    // ── Strict ────────────────────────────────────────────────────────────
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+
+    // ── Interop ───────────────────────────────────────────────────────────
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    // ── Unused (relaxed for library code) ─────────────────────────────────
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+
+    // ── Path aliases ──────────────────────────────────────────────────────
+    "paths": {
+      "tailwind-styled-v4":            ["./src/index.ts"],
+      "tailwind-styled-v4/compiler":   ["./src/compiler/index.ts"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist", "tests", "examples", "scripts"]
+}
