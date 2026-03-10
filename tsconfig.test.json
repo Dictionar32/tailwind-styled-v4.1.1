@@ -6,8 +6,7 @@
     "strict": false,
     "noImplicitReturns": false,
     "isolatedModules": false,
-    "rootDir": ".",
-    "include": ["src", "tests"]
+    "rootDir": "."
   },
   "include": ["src", "tests"]
 }
