@@ -1,0 +1,29 @@
+# Source
+src/
+tests/
+examples/
+scripts/
+
+# Config files
+tsconfig*.json
+tsup.config.ts
+.eslintrc*
+.prettierrc*
+*.config.ts
+*.config.js
+
+# Dev files
+.vscode/
+.github/
+.husky/
+*.log
+*.lock
+node_modules/
+.git/
+
+# Test artifacts
+coverage/
+.nyc_output/
+
+# Generated (keep dist/ only)
+tailwind.safelist.json

@@ -1,0 +1,36 @@
+{
+  // ── Tailwind IntelliSense ──────────────────────────────────────────────────
+  "tailwindCSS.experimental.classRegex": [
+    // tw.div`classes`  and  tw.div({ base: "classes" })
+    ["tw\\.\\w+`([^`]*)`", "([^`]*)"],
+    ["tw\\.\\w+\\(([^)]*)\\)", "\"([^\"]*)\""],
+    // cv({ base: "...", variants: { key: { val: "..." } } })
+    ["cv\\(([^)]*)\\)", "\"([^\"]*)\""],
+    // Component.extend`classes`
+    ["\\.extend`([^`]*)`", "([^`]*)"],
+    // withTw(Component, "classes")
+    ["withTw\\([^,]+,\\s*\"([^\"]*)", "([^\"]*)"],
+    // cls`classes`
+    ["cls`([^`]*)`", "([^`]*)"],
+    // cx("classes")  clsx("classes")  cn("classes")
+    ["(?:cx|clsx|cn|cxm)\\(([^)]*)\\)", "\"([^\"]*)\""]
+  ],
+
+  // ── TypeScript ─────────────────────────────────────────────────────────────
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "typescript.preferences.importModuleSpecifier": "shortest",
+  "typescript.suggest.autoImports": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // ── File Associations ──────────────────────────────────────────────────────
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+
+  // ── Emmet ─────────────────────────────────────────────────────────────────
+  "emmet.includeLanguages": {
+    "typescript": "html",
+    "typescriptreact": "html"
+  }
+}

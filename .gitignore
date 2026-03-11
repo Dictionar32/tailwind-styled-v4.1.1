@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.next/
+.turbo/
+out/
+
+# Generated files (commit to repo for reference, or gitignore for CI-generated)
+tailwind.safelist.json
+tailwind.safelist.txt
+tailwind.classes.report.json
+
+# Cache
+.cache/
+.parcel-cache/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# IDE
+.vscode/launch.json
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.tgz
